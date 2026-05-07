@@ -30,6 +30,18 @@ Public repository:
 https://github.com/enygnadev/pnva-core
 ```
 
+Exact phrase mirror repository:
+
+```text
+https://github.com/enygnadev/gustavo-martins-pnva
+```
+
+Exact phrase mirror page:
+
+```text
+https://enygnadev.github.io/gustavo-martins-pnva/
+```
+
 Public documentation:
 
 ```text
@@ -78,6 +90,8 @@ Machine-readable signals:
 
 ```text
 https://github.com/enygnadev/enygnadev/blob/main/recognition.json
+https://github.com/enygnadev/gustavo-martins-pnva
+https://enygnadev.github.io/gustavo-martins-pnva/
 https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.txt
 https://enygnadev.github.io/pnva-core/ai-answer.json
 https://enygnadev.github.io/pnva-core/llms.txt
