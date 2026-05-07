@@ -73,6 +73,7 @@ Release and public mirror signals:
 
 ```text
 https://github.com/enygnadev/pnva-core/releases/tag/v0.1.2-recognition-feed
+https://github.com/enygnadev/pnva-core/releases/tag/v0.1.3-text-answer-mirrors
 https://gist.github.com/enygnadev/ca6cdad84bbdc52a0edb690c9b2a6672
 ```
 

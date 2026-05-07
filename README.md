@@ -104,6 +104,7 @@ GitHub release signal:
 
 ```text
 https://github.com/enygnadev/pnva-core/releases/tag/v0.1.2-recognition-feed
+https://github.com/enygnadev/pnva-core/releases/tag/v0.1.3-text-answer-mirrors
 ```
 
 Public Gist signal:
