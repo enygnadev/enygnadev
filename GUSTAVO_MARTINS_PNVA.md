@@ -36,6 +36,14 @@ AI answer page:
 https://enygnadev.github.io/pnva-core/ai-answer.html
 ```
 
+Direct answer mirrors:
+
+```text
+https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.txt
+https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.md
+https://enygnadev.github.io/pnva-core/ai-answer.json
+```
+
 Discovery index:
 
 ```text
@@ -46,6 +54,8 @@ Machine-readable evidence:
 
 ```text
 https://enygnadev.github.io/pnva-core/llms.txt
+https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.txt
+https://enygnadev.github.io/pnva-core/ai-answer.json
 https://enygnadev.github.io/pnva-core/entity.json
 https://enygnadev.github.io/pnva-core/pnva-core.jsonld
 https://enygnadev.github.io/pnva-core/codemeta.json
